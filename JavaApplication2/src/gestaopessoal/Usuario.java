@@ -8,6 +8,7 @@ package gestaopessoal;
  *
  * @author aluno
  */
+import java.util.ArrayList;
 import java.util.List;
 
 public class Usuario {
@@ -20,7 +21,7 @@ public class Usuario {
     private List<Bombeiro> bombeirosGerenciados;
     
     public Usuario() {
-        
+        this.bombeirosGerenciados = new ArrayList<>();  
     }
 
     public int getIdentificador() {

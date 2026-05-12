@@ -1,5 +1,6 @@
 package gestaopessoal;
 
+import java.util.ArrayList;
 import java.util.Date;
 
 /**
@@ -7,12 +8,18 @@ import java.util.Date;
  * @author aluno
  */
 public class Ocorrencia {
-   
+
     private int identificadorOcorrencia;
     private String tipo;
     private Date data;
     private String hora;
     private String status;
+
+    private ArrayList<Equipe> equipes;
+
+    public Ocorrencia() {
+        equipes = new ArrayList<>();
+    }
 
     public int getIdentificadorOcorrencia() {
         return this.identificadorOcorrencia;
@@ -54,5 +61,4 @@ public class Ocorrencia {
         this.status = status;
     }
 
-   
 }

@@ -21,7 +21,11 @@ public class Bombeiro {
     private ArrayList<EscalaServico> escalasServico;
     private ArrayList<Treinamento> treinamentos;
 
-    public Bombeiro() {
+    public Bombeiro() { 
+        equipes = new ArrayList<>();
+        ocorrencias = new ArrayList<>();
+        escalasServico = new ArrayList<>();
+        treinamentos = new ArrayList<>();
     }
 
     public int getIdentificadorBombeiro() {

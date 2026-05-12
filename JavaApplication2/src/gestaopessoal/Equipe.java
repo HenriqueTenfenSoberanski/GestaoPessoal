@@ -14,6 +14,7 @@ public class Equipe {
     public Equipe() {
     }
 
+    
     public int getIdentificadorEquipe() {
         return this.identificadorEquipe;
     }
